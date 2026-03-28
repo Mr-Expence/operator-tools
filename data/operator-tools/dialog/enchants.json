@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Enchant Tool",
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "ench",
+      "label": "Enchantment",
+      "label_visible": true,
+      "initial": "minecraft:"
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "lvl",
+      "label": "Level",
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0
+    }
+  ],
+  "actions": [
+    {
+      "label": "Apply",
+      "width": 200,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function operator-tools:apply {ench:\"$(ench)\",lvl:$(lvl)}"
+      }
+    }
+  ]
+}

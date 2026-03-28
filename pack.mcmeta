@@ -1,0 +1,29 @@
+{
+  "pack": {
+    "description": {
+      "text": "Operator Tools",
+      "type": "text",
+      "extra": [
+        {
+          "text": "\nBy: Mr_Expence ",
+          "color": "blue"
+        },
+        {
+          "player": {
+            "name": "Mr_Expence"
+          },
+          "hat": true,
+          "color": "white"
+        }
+      ],
+      "color": "yellow"
+    },
+    "pack_format": 80,
+    "supported_formats": [
+      80,
+      999
+    ],
+    "min_format": 80,
+    "max_format": 999
+  }
+}
