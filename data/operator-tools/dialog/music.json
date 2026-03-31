@@ -1,0 +1,277 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Music",
+  "pause": false,
+  "can_close_with_escape": true,
+  "columns": 5,
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Click to play! ▶"
+  },
+  "inputs": [
+    {
+      "type": "minecraft:single_option",
+      "key": "sound",
+      "label": "",
+      "label_visible": false,
+      "options": [
+        {
+          "id": "@s",
+          "display": "Self",
+          "initial": true
+        },
+        {
+          "id": "@a",
+          "display": "Everyone"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "tempo",
+      "label": "Tempo",
+      "start": 0.5,
+      "end": 2,
+      "step": 0.01,
+      "initial": 1
+    }
+  ],
+  "actions": [
+    {
+      "label": "Disc - 11",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.11 master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - 13",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.13 master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - 5",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.5 master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Blocks",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.blocks master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Chat",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.chat master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Chirp",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.chirp master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Creator",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.creator master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Creator (Music Box)",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.creator_music_box master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Far",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.far master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Mall",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.mall master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Mellohi",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.mellohi master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Otherside",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.otherside master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Pigstep",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.pigstep master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Precipice",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.precipice master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Relic",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.relic master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Stal",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.stal master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Strad",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.strad master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Tears",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.tears master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Wait",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.wait master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Disc - Ward",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music_disc.ward master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Creative",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.creative master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Credits",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.credits master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Dragon",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.dragon master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Game",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.game master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Menu",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.menu master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Overworld",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.overworld.forest master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "Nether",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.nether.nether_wastes master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": "End",
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/playsound minecraft:music.end master $(sound) ~ ~ ~ 9999 $(tempo)"
+      }
+    },
+    {
+      "label": {
+        "text": "Stop Sound",
+        "bold": true,
+        "color": "#ff2424"
+      },
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "/stopsound $(sound)"
+      }
+    }
+  ]
+}

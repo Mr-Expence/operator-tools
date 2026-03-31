@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:multi_action",
+  "pause": false,
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "Other commands and tools",
+      "color": "gray",
+      "italic": true
+    }
+  },
+  "inputs": [
+    {
+      "type": "minecraft:single_option",
+      "key": "",
+      "label": "Difficulty",
+      "options": [
+        {
+          "id": "Peaceful"
+        },
+        {
+          "id": "Easy"
+        },
+        {
+          "id": "Normal",
+          "initial": true
+        },
+        {
+          "id": "Hard"
+        }
+      ]
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  },
+  "external_title": "Other",
+  "title": "Other",
+  "actions": [
+    {
+      "label": ""
+    }
+  ]
+}

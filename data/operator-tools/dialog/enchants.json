@@ -1,32 +1,614 @@
 {
   "type": "minecraft:multi_action",
-  "title": "Enchant Tool",
-  "inputs": [
+  "title": "Enchanter",
+  "external_title": "Enchanter",
+  "columns": 1,
+  "can_close_with_escape": true,
+  "pause": false,
+  "body": [
     {
-      "type": "minecraft:text",
-      "key": "ench",
-      "label": "Enchantment",
-      "label_visible": true,
-      "initial": "minecraft:"
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Select all the enchantments you want and then click apply.",
+        "color": "gray",
+        "italic": true
+      },
+      "width": 360
     },
     {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Click clear to remove all enchantments",
+        "color": "gray",
+        "italic": true
+      }
+    }
+  ],
+  "inputs": [
+    {
       "type": "minecraft:number_range",
-      "key": "lvl",
-      "label": "Level",
+      "key": "sharpness",
+      "label": {
+        "text": "Sharpness"
+      },
       "start": 0,
       "end": 255,
       "step": 1,
-      "initial": 0
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "smite",
+      "label": {
+        "text": "Smite"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "bane_of_arthropods",
+      "label": {
+        "text": "Bane of Arthropods"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "knockback",
+      "label": {
+        "text": "Knockback"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "fire_aspect",
+      "label": {
+        "text": "Fire Aspect"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "looting",
+      "label": {
+        "text": "Looting"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "sweeping_edge",
+      "label": {
+        "text": "Sweeping Edge"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "lunge",
+      "label": {
+        "text": "Lunge"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "efficiency",
+      "label": {
+        "text": "Efficiency"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "silk_touch",
+      "label": {
+        "text": "Silk Touch"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "unbreaking",
+      "label": {
+        "text": "Unbreaking"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "fortune",
+      "label": {
+        "text": "Fortune"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "power",
+      "label": {
+        "text": "Power"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "punch",
+      "label": {
+        "text": "Punch"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "flame",
+      "label": {
+        "text": "Flame"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "infinity",
+      "label": {
+        "text": "Infinity"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "luck_of_the_sea",
+      "label": {
+        "text": "Luck of the Sea"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "lure",
+      "label": {
+        "text": "Lure"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "loyalty",
+      "label": {
+        "text": "Loyalty"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "impaling",
+      "label": {
+        "text": "Impaling"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "riptide",
+      "label": {
+        "text": "Riptide"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "channeling",
+      "label": {
+        "text": "Channeling"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "multishot",
+      "label": {
+        "text": "Multishot"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "quick_charge",
+      "label": {
+        "text": "Quick Charge"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "piercing",
+      "label": {
+        "text": "Piercing"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "protection",
+      "label": {
+        "text": "Protection"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "fire_protection",
+      "label": {
+        "text": "Fire Protection"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "feather_falling",
+      "label": {
+        "text": "Feather Falling"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "blast_protection",
+      "label": {
+        "text": "Blast Protection"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "projectile_protection",
+      "label": {
+        "text": "Projectile Protection"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "respiration",
+      "label": {
+        "text": "Respiration"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "aqua_affinity",
+      "label": {
+        "text": "Aqua Affinity"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "thorns",
+      "label": {
+        "text": "Thorns"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "depth_strider",
+      "label": {
+        "text": "Depth Strider"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "frost_walker",
+      "label": {
+        "text": "Frost Walker"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "binding_curse",
+      "label": {
+        "text": "Curse of Binding"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "soul_speed",
+      "label": {
+        "text": "Soul Speed"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "swift_sneak",
+      "label": {
+        "text": "Swift Sneak"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "mending",
+      "label": {
+        "text": "Mending"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "vanishing_curse",
+      "label": {
+        "text": "Curse of Vanishing"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "density",
+      "label": {
+        "text": "Density"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "breach",
+      "label": {
+        "text": "Breach"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "wind_burst",
+      "label": {
+        "text": "Wind Burst"
+      },
+      "start": 0,
+      "end": 255,
+      "step": 1,
+      "initial": 0,
+      "width": 300
     }
   ],
   "actions": [
     {
-      "label": "Apply",
-      "width": 200,
+      "label": {
+        "text": "Apply",
+        "color": "green"
+      },
       "action": {
-        "type": "minecraft:dynamic/run_command",
-        "template": "function operator-tools:apply {ench:\"$(ench)\",lvl:$(lvl)}"
+        "type": "dynamic/run_command",
+        "template": "/function operator-tools:apply {sharpness:\"$(sharpness)\",smite:\"$(smite)\",bane_of_arthropods:\"$(bane_of_arthropods)\",knockback:\"$(knockback)\",fire_aspect:\"$(fire_aspect)\",looting:\"$(looting)\",sweeping_edge:\"$(sweeping_edge)\",lunge:\"$(lunge)\",efficiency:\"$(efficiency)\",silk_touch:\"$(silk_touch)\",unbreaking:\"$(unbreaking)\",fortune:\"$(fortune)\",power:\"$(power)\",punch:\"$(punch)\",flame:\"$(flame)\",infinity:\"$(infinity)\",luck_of_the_sea:\"$(luck_of_the_sea)\",lure:\"$(lure)\",loyalty:\"$(loyalty)\",impaling:\"$(impaling)\",riptide:\"$(riptide)\",channeling:\"$(channeling)\",multishot:\"$(multishot)\",quick_charge:\"$(quick_charge)\",piercing:\"$(piercing)\",protection:\"$(protection)\",fire_protection:\"$(fire_protection)\",feather_falling:\"$(feather_falling)\",blast_protection:\"$(blast_protection)\",projectile_protection:\"$(projectile_protection)\",respiration:\"$(respiration)\",aqua_affinity:\"$(aqua_affinity)\",thorns:\"$(thorns)\",depth_strider:\"$(depth_strider)\",frost_walker:\"$(frost_walker)\",binding_curse:\"$(binding_curse)\",soul_speed:\"$(soul_speed)\",swift_sneak:\"$(swift_sneak)\",mending:\"$(mending)\",vanishing_curse:\"$(vanishing_curse)\",density:\"$(density)\",breach:\"$(breach)\",wind_burst:\"$(wind_burst)\"}"
+      }
+    },
+    {
+      "label": {
+        "text": "Apply",
+        "color": "green"
+      },
+      "action": {
+        "type": "dynamic/run_command",
+          "template": "item modify entity @s weapon.mainhand { \"function\": \"minecraft:set_components\", \"components\": { \"minecraft:enchantments\": { \"sharpness\": $(sharpness), \"smite\": $(smite), \"bane_of_arthropods\": $(bane_of_arthropods), \"knockback\": $(knockback), \"fire_aspect\": $(fire_aspect), \"looting\": $(looting), \"sweeping_edge\": $(sweeping_edge), \"lunge\": $(lunge), \"efficiency\": $(efficiency), \"silk_touch\": $(silk_touch), \"unbreaking\": $(unbreaking), \"fortune\": $(fortune), \"power\": $(power), \"punch\": $(punch), \"flame\": $(flame), \"infinity\": $(infinity), \"luck_of_the_sea\": $(luck_of_the_sea), \"lure\": $(lure), \"loyalty\": $(loyalty), \"impaling\": $(impaling), \"riptide\": $(riptide), \"channeling\": $(channeling), \"multishot\": $(multishot), \"quick_charge\": $(quick_charge), \"piercing\": $(piercing), \"protection\": $(protection), \"fire_protection\": $(fire_protection), \"feather_falling\": $(feather_falling), \"blast_protection\": $(blast_protection), \"projectile_protection\": $(projectile_protection), \"respiration\": $(respiration), \"aqua_affinity\": $(aqua_affinity), \"thorns\": $(thorns), \"depth_strider\": $(depth_strider), \"frost_walker\": $(frost_walker), \"binding_curse\": $(binding_curse), \"soul_speed\": $(soul_speed), \"swift_sneak\": $(swift_sneak), \"mending\": $(mending), \"vanishing_curse\": $(vanishing_curse), \"density\": $(density), \"breach\": $(breach), \"wind_burst\": $(wind_burst) }}}"
+      }   
+    },
+    {
+      "label": {
+        "text": "Max Enchants",
+        "color": "gold"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/function operator-tools:max"
+      }
+    },
+    {
+      "label": {
+        "text": "Max Legal 1",
+        "color": "yellow"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/function operator-tools:max-legal_one"
+      }
+    },
+    {
+      "label": {
+        "text": "Max Legal 2",
+        "color": "yellow"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/function operator-tools:max-legal_two"
+      }
+    },
+    {
+      "label": {
+        "text": "Clear",
+        "color": "red"
+      },
+      "action": {
+        "type": "run_command",
+        "command": "item modify entity @s weapon.mainhand operator-tools:clear_enchants"
       }
     }
-  ]
+  ],
+  "exit_action": {
+    "label": {
+      "text": "Close",
+      "color": "gray"
+    },
+    "width": 100
+  }
 }

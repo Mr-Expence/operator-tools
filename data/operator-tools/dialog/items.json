@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:multi_action",
+  "pause": false,
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "Give yourself custom items",
+      "color": "gray",
+      "italic": true
+    }
+  },
+  "inputs": [],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  },
+  "external_title": "Items",
+  "title": "Items",
+  "actions": [
+    {
+      "label": "Armor Stands Arms",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "give @s armor_stand[entity_data={id:\"minecraft:armor_stand\",ShowArms:1b},item_name=\"Armor Stand Arms\"] 1"
+      }
+    },
+    {
+      "label": "Tnt Spawn Egg",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "give @s wither_spawn_egg[item_name=\"Tnt Spawn Egg\",entity_data={id:\"minecraft:tnt\"}] 1"
+      }
+    },
+    {
+      "label": "Charged Creeper Spawn Egg",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "give @s creeper_spawn_egg[item_name=\"Charged Creeper Spawn Egg\",entity_data={id:\"minecraft:creeper\",powered:1b}] 1"
+      }
+    }
+  ]
+}

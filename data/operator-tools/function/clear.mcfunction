@@ -1,0 +1,1 @@
+item modify entity @s weapon.mainhand operator-tools:clear_enchants
